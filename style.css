@@ -1,0 +1,228 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+    background-color: #FFDDDD;
+}
+
+header {
+    background-color:#FFF4DE;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px;
+    border-radius: 25px 20px 25px 20px;
+    border-left: 10px  solid #f3a9c3;
+    border-right: 10px solid #f3a9c3;
+}
+
+nav ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+nav ul li a {
+    text-decoration:solid;
+    color: #000000;
+    font-weight: bold;
+}
+nav ul li a:hover {
+    color: #062a2e;
+    text-decoration: underline;
+    text-underline-offset: 10px;
+    text-decoration-color: #FFCFDF;
+}
+a button {
+    background-color: #FFCFDF;;
+    color: #E8DCC4;
+    padding: 8px 30px;
+    border-left: 4px solid #FFCFDF;;
+    border-radius: 12px, 12px;
+    border-right: 4px solid #FFCFDF;;
+}
+a button {
+    background-color:#C6DCE4;
+    color: black;
+    padding: 8px 30px;
+    border-left: #baf8ff;
+    border-right: #abf7ff;    
+}
+a button:hover {
+    background-color: #ffcfdf;
+}
+
+.logo img {
+    width: 120px;
+}
+#hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px;
+}
+
+.left-hero img {
+    width: 250%;
+}
+
+.left-hero:hover {
+    transform: scale(1.2);
+    transition: all ease-in-out .3s;
+}
+
+.right-hero h1 {
+    font-size: 56px;
+    color: #f8b4dc;
+    background-image: linear-gradient(to left, #f1b6d4 , white);
+    padding: 12px 40px;
+    border-left: 13px solid #ffd7e3;
+    border-radius:  10px 30px 10px 30px;
+}
+#about h1 {
+    color: #770128;
+}
+.left-about {
+    width: 60%;
+}
+.card {
+    background-color:#FFF4DE;
+    padding: 20px;
+    flex: 1;
+    flex-direction: column;
+    gap: 20px;
+    min-width: 300px;
+    margin-top: 20px;
+    border-left: 20px solid #FFE8C4;
+    border-radius: 40px 0 0 40px;
+    box-shadow: 8px 8px 10px hsl(65, 68%, 90%);
+}
+
+
+Project {
+    background-color: #b8738a;
+    padding: 40px;
+}
+#projects h1 {
+    color:#770128;
+}
+.cards {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+#contact {
+    background-image: linear-gradient(to right, #fab8ce , white);
+    padding: 40px;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+contact {
+    display: flex;
+    gap: 40px;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 60px 20px;
+  }
+
+  .contact-info,
+  .contact-form {
+    flex: 1;
+  }
+
+  /* Left column */
+  .contact-info h2 {
+    color: #770128;
+    font-size: 40px;
+    line-height: 1.2;
+    margin-bottom: 15px;
+  }
+
+  .contact-info p {
+    margin-bottom: 20px;
+  }
+
+  .contact-info a {
+    display: block;
+    width: fit-content;
+    margin-bottom: 12px;
+    padding: 8px 20px;
+    background: white;
+    color: #000000;
+    font-weight: bold;
+    text-decoration: none;
+    border: 2px solid #5c1f57;
+    border-radius: 30px;
+  }
+
+  .contact-info a:hover {
+    background: #f57eb5;
+  }
+
+  /* Right column */
+  .contact-form {
+    background: white;
+    padding: 30px;
+    border: 3px solid #5c1f57;
+    border-radius: 30px;
+    box-shadow: 8px 8px 0 #FFE8C4;
+  }
+
+  .contact-form h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+  }
+
+  .contact-form label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 4px;
+  }
+
+  .contact-form input,
+  .contact-form textarea {
+    width: 100%;
+    margin-bottom: 15px;
+    padding: 10px;
+    font-family: inherit;
+    font-size: 16px;
+    border: 2px solid #1f2a5c;
+    border-radius: 10px;
+    background: #eaf2ff;
+  }
+
+  .contact-form button {
+    padding: 12px 28px;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: bold;
+    color: rgb(255, 255, 255);
+    background: #fab8ce;
+    border: none;
+    border-radius:0 15px 0 12px;
+    cursor: pointer
+  }
+
+  .contact-form button:hover {
+    background: #f57eb5;
+    color: #521f5c;
+    border: 2px solid #593563;
+  }
+
+  /* ===== FOOTER: 1 column ===== */
+  .footer {
+    background: #FFE8C4;
+    color: #eaf2ff;
+    text-align: center;
+    padding: 50px 20px;
+  }
+.footer h3 {
+  color: #FCAD38;
+}
+  .footer h5 {
+    color: #000000;
+    margin-bottom: 40px;
+  }
